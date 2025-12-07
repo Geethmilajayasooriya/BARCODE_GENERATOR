@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100vh;
+    background: #6187a1;
+    padding-top: 50px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#txtccode {
+    font-size: 1.5rem;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 300px;
+}
+
+button {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#btn {
+    background: linear-gradient(135deg, #4a90e2, #2575fc);
+}
+
+#btn:hover {
+    background: linear-gradient(135deg, #1c6de0, #1a5edb);
+}
+
+#btn-clear {
+    background-color: #f44336;
+    color: white;
+}
+
+#btn-clear:hover {
+    background-color: #d32f2f;
+}
+
+#barcode {
+    margin-top: 20px;
+}
+
+#btn-download {
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+}
+
+#btn-download:hover {
+    background: linear-gradient(135deg, #45a049, #1b5e20);
+}
