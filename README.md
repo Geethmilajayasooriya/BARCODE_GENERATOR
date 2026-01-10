@@ -41,7 +41,3 @@ BarcodeGenerator/
 
 
 
--
-
-## 👨‍💻 Author
-**Your Name** – [GitHub](https://github.com/YourUsername)  
